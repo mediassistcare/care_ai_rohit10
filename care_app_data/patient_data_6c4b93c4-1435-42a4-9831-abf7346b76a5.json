@@ -1,0 +1,793 @@
+{
+  "session_info": {
+    "session_id": "6c4b93c4-1435-42a4-9831-abf7346b76a5",
+    "created_at": "2025-08-16T18:50:13.954879",
+    "last_updated": "2025-08-16T19:02:39.401211",
+    "highest_step_completed": 6
+  },
+  "step1": {
+    "step_name": "Case Category Selection",
+    "form_data": {
+      "case_category": "illness"
+    },
+    "ai_generated_data": {},
+    "files_uploaded": {},
+    "timestamp": "2025-08-16T18:50:13.956885",
+    "data_source": "user_input",
+    "step_completed": true
+  },
+  "step2": {
+    "step_name": "Patient Registration",
+    "form_data": {
+      "full_name": "Savani Monika Digneshbhai",
+      "date_of_birth": "1995-04-04",
+      "gender": "female",
+      "address": "227/228, Krushna Nagar, Cowsway Road, Near Multi-Purpoj Hall, Katargam, Surat City, Surat, Gujarat - 395004",
+      "language": "english",
+      "occupation": "farmer",
+      "marital_status": "single",
+      "education_level": "primary",
+      "employment_status": "employed",
+      "economic_status": "lower",
+      "income_source": "employment",
+      "diabetes": "no",
+      "hypertension": "no",
+      "asthma": "no",
+      "heart_disease": "no",
+      "family_history": "none",
+      "calculated_age": "30",
+      "lab_reports": "yes",
+      "medical_images": "yes",
+      "signaling_reports": "yes",
+      "emr_existing": "yes",
+      "currently_pregnant": "no",
+      "recent_childbirth": "no"
+    },
+    "ai_generated_data": {
+      "aadhaar_extraction": {
+        "aadhaar_number": "2888 6761 6316",
+        "address": "227/228, Krushna Nagar, Cowsway Road, Near Multi-Purpoj Hall, Katargam, Surat City, Surat, Gujarat - 395004",
+        "date_of_birth": "04/04/1995",
+        "extracted_from": "both sides",
+        "extraction_confidence": "high",
+        "full_name": "Savani Monika Digneshbhai",
+        "gender": "Female"
+      }
+    },
+    "files_uploaded": {
+      "aadhar_combined": {
+        "filename": "aadhaar.jpg",
+        "upload_timestamp": "2025-08-16T18:50:47.575491",
+        "field_name": "aadhar_combined",
+        "content_type": "image/jpeg"
+      }
+    },
+    "timestamp": "2025-08-16T18:50:47.599955",
+    "data_source": "user_input_and_extraction",
+    "step_completed": true
+  },
+  "step3": {
+    "step_name": "Vital Signs & Medical Photos",
+    "form_data": {
+      "temperature": "101",
+      "temperature_unit": "fahrenheit",
+      "pulse_rate": "90",
+      "respiratory_rate": "16",
+      "systolic_bp": "120",
+      "diastolic_bp": "65",
+      "oxygen_saturation": "99",
+      "bmi": "21",
+      "blood_glucose": "200",
+      "glucose_timing": "random",
+      "lung_congestion": "moderate",
+      "water_in_lungs": "none",
+      "ecg_available": "no"
+    },
+    "ai_generated_data": {},
+    "files_uploaded": {},
+    "timestamp": "2025-08-16T18:51:00.980807",
+    "data_source": "user_input_and_analysis",
+    "step_completed": true
+  },
+  "step4": {
+    "step_name": "Medical Records & Contact Information",
+    "form_data": {},
+    "ai_generated_data": {
+      "generated_questions": "[{\"abnormal_finding\":\"Body Temperature: 101.0 \u00b0F (Normal: 97.0-99.0 \u00b0F)\",\"medical_concern\":\"fever\",\"priority\":\"high\",\"question\":\"Your body temperature is 101.0 \u00b0F, which is elevated above the normal range of 97.0-99.0 \u00b0F. Are you experiencing any symptoms such as chills, sweating, or feeling unusually warm?\"},{\"abnormal_finding\":\"Body Temperature: 101.0 \u00b0F (Normal: 97.0-99.0 \u00b0F)\",\"medical_concern\":\"fever duration\",\"priority\":\"medium\",\"question\":\"How long have you had a fever of 101.0 \u00b0F, and did it start suddenly or gradually?\"},{\"abnormal_finding\":\"Body Temperature: 101.0 \u00b0F (Normal: 97.0-99.0 \u00b0F)\",\"medical_concern\":\"associated symptoms\",\"priority\":\"medium\",\"question\":\"Have you noticed any other symptoms accompanying your fever of 101.0 \u00b0F, such as a sore throat, cough, or body aches?\"},{\"abnormal_finding\":\"Blood Glucose: 200.0 mg/dL (Normal: 70-140 mg/dL)\",\"medical_concern\":\"hyperglycemia\",\"priority\":\"high\",\"question\":\"Your blood glucose level is 200.0 mg/dL, which is elevated above the normal range of 70-140 mg/dL. Have you been experiencing increased thirst, frequent urination, or unexplained weight loss?\"},{\"abnormal_finding\":\"Blood Glucose: 200.0 mg/dL (Normal: 70-140 mg/dL)\",\"medical_concern\":\"hyperglycemia duration\",\"priority\":\"medium\",\"question\":\"How long have you noticed your blood glucose levels being elevated, and have you had any recent changes in diet or medication?\"},{\"abnormal_finding\":\"Blood Glucose: 200.0 mg/dL (Normal: 70-140 mg/dL)\",\"medical_concern\":\"associated symptoms\",\"priority\":\"medium\",\"question\":\"Have you experienced any symptoms such as fatigue, blurred vision, or headaches in conjunction with your elevated blood glucose level of 200.0 mg/dL?\"},{\"abnormal_finding\":\"Respiratory: Lung congestion: moderate\",\"medical_concern\":\"lung congestion\",\"priority\":\"high\",\"question\":\"You have moderate lung congestion. Are you experiencing any symptoms such as a persistent cough, wheezing, or difficulty breathing?\"},{\"abnormal_finding\":\"Respiratory: Lung congestion: moderate\",\"medical_concern\":\"lung congestion duration\",\"priority\":\"medium\",\"question\":\"When did you first notice symptoms of lung congestion, and have they been getting progressively worse?\"}]",
+      "followup_answers": {
+        "0": {
+          "answer": "yes",
+          "answered_at": "2025-08-16T18:52:04.563206"
+        },
+        "1": {
+          "answer": "2 weeks",
+          "answered_at": "2025-08-16T18:52:04.563206"
+        },
+        "2": {
+          "answer": "yes",
+          "answered_at": "2025-08-16T18:52:04.563206"
+        },
+        "3": {
+          "answer": "yes",
+          "answered_at": "2025-08-16T18:52:04.563206"
+        },
+        "4": {
+          "answer": "no",
+          "answered_at": "2025-08-16T18:52:04.563206"
+        },
+        "5": {
+          "answer": "yes blurred vision and headache",
+          "answered_at": "2025-08-16T18:52:04.563206"
+        },
+        "6": {
+          "answer": "yes",
+          "answered_at": "2025-08-16T18:52:04.563206"
+        },
+        "7": {
+          "answer": "2 weeks",
+          "answered_at": "2025-08-16T18:52:04.563206"
+        }
+      }
+    },
+    "files_uploaded": {},
+    "timestamp": "2025-08-16T18:52:04.580765",
+    "data_source": "user_input_and_analysis",
+    "step_completed": true
+  },
+  "step5": {
+    "step_name": "Complaints & Symptoms",
+    "form_data": {
+      "complaint_text": "not feeling well, fatigued, frequent urination, blurred vision"
+    },
+    "ai_generated_data": {
+      "abnormal_findings": [
+        {
+          "finding": "Body Temperature: 101.0 \u00b0F (Normal: 97.0-99.0 \u00b0F)",
+          "concern": "fever",
+          "priority": "high",
+          "question": "Your body temperature is 101.0 \u00b0F, which is elevated above the normal range of 97.0-99.0 \u00b0F. Are you experiencing any symptoms such as chills, sweating, or feeling unusually warm?"
+        },
+        {
+          "finding": "Body Temperature: 101.0 \u00b0F (Normal: 97.0-99.0 \u00b0F)",
+          "concern": "fever duration",
+          "priority": "medium",
+          "question": "How long have you had a fever of 101.0 \u00b0F, and did it start suddenly or gradually?"
+        },
+        {
+          "finding": "Body Temperature: 101.0 \u00b0F (Normal: 97.0-99.0 \u00b0F)",
+          "concern": "associated symptoms",
+          "priority": "medium",
+          "question": "Have you noticed any other symptoms accompanying your fever of 101.0 \u00b0F, such as a sore throat, cough, or body aches?"
+        },
+        {
+          "finding": "Blood Glucose: 200.0 mg/dL (Normal: 70-140 mg/dL)",
+          "concern": "hyperglycemia",
+          "priority": "high",
+          "question": "Your blood glucose level is 200.0 mg/dL, which is elevated above the normal range of 70-140 mg/dL. Have you been experiencing increased thirst, frequent urination, or unexplained weight loss?"
+        },
+        {
+          "finding": "Blood Glucose: 200.0 mg/dL (Normal: 70-140 mg/dL)",
+          "concern": "hyperglycemia duration",
+          "priority": "medium",
+          "question": "How long have you noticed your blood glucose levels being elevated, and have you had any recent changes in diet or medication?"
+        },
+        {
+          "finding": "Blood Glucose: 200.0 mg/dL (Normal: 70-140 mg/dL)",
+          "concern": "associated symptoms",
+          "priority": "medium",
+          "question": "Have you experienced any symptoms such as fatigue, blurred vision, or headaches in conjunction with your elevated blood glucose level of 200.0 mg/dL?"
+        },
+        {
+          "finding": "Respiratory: Lung congestion: moderate",
+          "concern": "lung congestion",
+          "priority": "high",
+          "question": "You have moderate lung congestion. Are you experiencing any symptoms such as a persistent cough, wheezing, or difficulty breathing?"
+        },
+        {
+          "finding": "Respiratory: Lung congestion: moderate",
+          "concern": "lung congestion duration",
+          "priority": "medium",
+          "question": "When did you first notice symptoms of lung congestion, and have they been getting progressively worse?"
+        }
+      ],
+      "symptom_insights": {
+        "key_insights": [
+          "The symptoms are suggestive of hyperglycemia, possibly due to diabetes.",
+          "The presence of fever and lung congestion may indicate an underlying infection.",
+          "The blood glucose level of 200 mg/dL is concerning, especially with the presence of other symptoms."
+        ],
+        "medical_labels": [
+          {
+            "category": "symptom",
+            "confidence": 90,
+            "description": "A feeling of tiredness or exhaustion that is not relieved by rest.",
+            "label": "Fatigue",
+            "severity": "moderate"
+          },
+          {
+            "category": "symptom",
+            "confidence": 85,
+            "description": "Increased frequency of urination, which can be a sign of diabetes or other conditions.",
+            "label": "Polyuria",
+            "severity": "moderate"
+          },
+          {
+            "category": "symptom",
+            "confidence": 88,
+            "description": "A lack of sharpness of vision resulting in the inability to see fine details.",
+            "label": "Blurred Vision",
+            "severity": "moderate"
+          },
+          {
+            "category": "finding",
+            "confidence": 92,
+            "description": "Elevated body temperature, often indicating infection or inflammation.",
+            "label": "Fever",
+            "severity": "moderate"
+          },
+          {
+            "category": "condition",
+            "confidence": 95,
+            "description": "Elevated blood glucose levels, potentially indicative of diabetes.",
+            "label": "Hyperglycemia",
+            "severity": "moderate"
+          }
+        ],
+        "symptom_summary": {
+          "affected_systems": [
+            "Endocrine",
+            "Visual",
+            "Urinary"
+          ],
+          "duration_significance": "The acute presentation suggests an urgent need for evaluation.",
+          "next_steps": "Recommend immediate blood glucose monitoring, assessment for diabetic complications, and possible referral to an endocrinologist.",
+          "primary_concern": "Hyperglycemia"
+        },
+        "urgency_assessment": {
+          "immediate_concerns": [
+            "Risk of diabetic complications",
+            "Potential for diabetic ketoacidosis"
+          ],
+          "level": "high",
+          "reasoning": "The combination of hyperglycemia, fatigue, frequent urination, and blurred vision suggests possible uncontrolled diabetes, which requires prompt evaluation."
+        }
+      },
+      "insights_generated_at": "2025-08-16T19:00:54.046197"
+    },
+    "files_uploaded": {},
+    "timestamp": "2025-08-16T19:00:54.054796",
+    "data_source": "user_input_and_ai_analysis",
+    "step_completed": true
+  },
+  "step6": {
+    "step_name": "Analysis & Diagnosis",
+    "form_data": {
+      "question_responses_completed": true,
+      "questions_answered": 12,
+      "questions_generated": 12
+    },
+    "ai_generated_data": {
+      "question_responses": {
+        "0": {
+          "question": "When did you first notice feeling unusually tired or exhausted?",
+          "category": "onset",
+          "answer_value": "A week ago",
+          "timestamp": "2025-08-16T13:32:32.610Z"
+        },
+        "1": {
+          "question": "How would you describe your level of tiredness right now?",
+          "category": "severity",
+          "answer_value": "Moderate",
+          "timestamp": "2025-08-16T13:32:33.909Z"
+        },
+        "2": {
+          "question": "How often do you feel the need to urinate during the day?",
+          "category": "frequency",
+          "answer_value": "Every hour",
+          "timestamp": "2025-08-16T13:32:36.448Z"
+        },
+        "3": {
+          "question": "What tends to make your blurred vision worse?",
+          "category": "aggravating",
+          "answer_value": "Reading",
+          "timestamp": "2025-08-16T13:31:46.932Z"
+        },
+        "4": {
+          "question": "When do you notice your vision becoming blurry?",
+          "category": "onset",
+          "answer_value": "At night",
+          "timestamp": "2025-08-16T13:31:48.274Z"
+        },
+        "5": {
+          "question": "How high does your fever usually get?",
+          "category": "severity",
+          "answer_value": "101-102 \u00b0F",
+          "timestamp": "2025-08-16T13:31:49.712Z"
+        },
+        "6": {
+          "question": "What do you do that helps reduce your fever?",
+          "category": "relieving",
+          "answer_value": "Medication",
+          "timestamp": "2025-08-16T13:31:50.980Z"
+        },
+        "7": {
+          "question": "Have you been feeling more thirsty than usual?",
+          "category": "characteristics",
+          "answer_value": "Yes, very thirsty",
+          "timestamp": "2025-08-16T13:31:52.463Z"
+        },
+        "8": {
+          "question": "How often do you experience blurred vision?",
+          "category": "frequency",
+          "answer_value": "Several times a day",
+          "timestamp": "2025-08-16T13:31:55.162Z"
+        },
+        "9": {
+          "question": "What usually makes your fatigue feel a bit better?",
+          "category": "relieving",
+          "answer_value": "Sleeping",
+          "timestamp": "2025-08-16T13:31:58.904Z"
+        },
+        "10": {
+          "question": "What activities seem to make your fatigue worse?",
+          "category": "aggravating",
+          "answer_value": "Physical exertion",
+          "timestamp": "2025-08-16T13:32:13.276Z"
+        },
+        "11": {
+          "question": "What symptoms do you experience when your fever is high?",
+          "category": "characteristics",
+          "answer_value": "Chills",
+          "timestamp": "2025-08-16T13:32:15.877Z"
+        }
+      },
+      "original_questions": [
+        {
+          "category": "onset",
+          "options": [
+            "A few days ago",
+            "A week ago",
+            "Several weeks ago",
+            "I'm not sure"
+          ],
+          "question": "When did you first notice feeling unusually tired or exhausted?",
+          "relevance": "Identifying the onset of fatigue can help determine if it is related to a recent event or ongoing condition.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "severity",
+          "options": [
+            "Mild",
+            "Moderate",
+            "Severe",
+            "I can hardly function",
+            "I'm not sure"
+          ],
+          "question": "How would you describe your level of tiredness right now?",
+          "relevance": "Understanding the current severity of fatigue can indicate the need for immediate intervention.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "frequency",
+          "options": [
+            "Every hour",
+            "Every couple of hours",
+            "A few times a day",
+            "I'm not sure"
+          ],
+          "question": "How often do you feel the need to urinate during the day?",
+          "relevance": "Frequent urination can indicate issues like diabetes or a urinary tract infection.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "aggravating",
+          "options": [
+            "Bright lights",
+            "Reading",
+            "Fatigue",
+            "I'm not sure"
+          ],
+          "question": "What tends to make your blurred vision worse?",
+          "relevance": "Identifying factors that worsen blurred vision can help in diagnosing underlying causes.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "onset",
+          "options": [
+            "In the morning",
+            "At night",
+            "All the time",
+            "I'm not sure"
+          ],
+          "question": "When do you notice your vision becoming blurry?",
+          "relevance": "The timing of blurred vision can provide clues to its cause, such as fluctuating blood sugar levels.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "severity",
+          "options": [
+            "99-100 \u00b0F",
+            "101-102 \u00b0F",
+            "103 \u00b0F or higher",
+            "I'm not sure"
+          ],
+          "question": "How high does your fever usually get?",
+          "relevance": "Knowing the severity of a fever is crucial for assessing the risk of infection or other serious conditions.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "relieving",
+          "options": [
+            "Rest",
+            "Medication",
+            "Cool compresses",
+            "I'm not sure"
+          ],
+          "question": "What do you do that helps reduce your fever?",
+          "relevance": "Understanding what relieves a fever can guide treatment options and management strategies.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, very thirsty",
+            "A little more than usual",
+            "No change",
+            "I'm not sure"
+          ],
+          "question": "Have you been feeling more thirsty than usual?",
+          "relevance": "Excessive thirst combined with frequent urination could indicate high blood sugar levels.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "frequency",
+          "options": [
+            "Constantly",
+            "Several times a day",
+            "Occasionally",
+            "I'm not sure"
+          ],
+          "question": "How often do you experience blurred vision?",
+          "relevance": "Frequency helps in identifying if blurred vision is a persistent issue or related to specific triggers.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "relieving",
+          "options": [
+            "Sleeping",
+            "Drinking fluids",
+            "Taking breaks",
+            "I'm not sure"
+          ],
+          "question": "What usually makes your fatigue feel a bit better?",
+          "relevance": "Identifying relieving factors for fatigue can aid in managing symptoms and improving quality of life.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "aggravating",
+          "options": [
+            "Physical exertion",
+            "Mental tasks",
+            "Stress",
+            "I'm not sure"
+          ],
+          "question": "What activities seem to make your fatigue worse?",
+          "relevance": "Knowing what aggravates fatigue can help in planning daily activities and avoiding exacerbation.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Chills",
+            "Sweating",
+            "Feeling hot",
+            "I'm not sure"
+          ],
+          "question": "What symptoms do you experience when your fever is high?",
+          "relevance": "Characterizing symptoms associated with fever can help in diagnosing the underlying cause.",
+          "type": "multiple_choice"
+        }
+      ],
+      "analysis_metadata": {
+        "total_questions_generated": 12,
+        "questions_answered": 12,
+        "completion_timestamp": "2025-08-16T13:32:39.392Z"
+      },
+      "total_questions_generated": 12,
+      "total_questions_answered": 12,
+      "completion_rate": 1.0,
+      "completed_at": "2025-08-16T19:02:39.398733",
+      "session_data": {
+        "questions_generated_from": {
+          "step3_vitals": true,
+          "step4_followups": true,
+          "step5_symptoms": true
+        },
+        "priority_distribution": {
+          "step5_priority": 0.8,
+          "step3_step4_priority": 0.2
+        }
+      },
+      "organized_qa_pairs": [
+        {
+          "question_index": 0,
+          "question_text": "When did you first notice feeling unusually tired or exhausted?",
+          "question_category": "onset",
+          "answer": "A week ago",
+          "answered_at": "2025-08-16T13:32:32.610Z",
+          "original_question_data": {
+            "category": "onset",
+            "options": [
+              "A few days ago",
+              "A week ago",
+              "Several weeks ago",
+              "I'm not sure"
+            ],
+            "question": "When did you first notice feeling unusually tired or exhausted?",
+            "relevance": "Identifying the onset of fatigue can help determine if it is related to a recent event or ongoing condition.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 1,
+          "question_text": "How would you describe your level of tiredness right now?",
+          "question_category": "severity",
+          "answer": "Moderate",
+          "answered_at": "2025-08-16T13:32:33.909Z",
+          "original_question_data": {
+            "category": "severity",
+            "options": [
+              "Mild",
+              "Moderate",
+              "Severe",
+              "I can hardly function",
+              "I'm not sure"
+            ],
+            "question": "How would you describe your level of tiredness right now?",
+            "relevance": "Understanding the current severity of fatigue can indicate the need for immediate intervention.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 2,
+          "question_text": "How often do you feel the need to urinate during the day?",
+          "question_category": "frequency",
+          "answer": "Every hour",
+          "answered_at": "2025-08-16T13:32:36.448Z",
+          "original_question_data": {
+            "category": "frequency",
+            "options": [
+              "Every hour",
+              "Every couple of hours",
+              "A few times a day",
+              "I'm not sure"
+            ],
+            "question": "How often do you feel the need to urinate during the day?",
+            "relevance": "Frequent urination can indicate issues like diabetes or a urinary tract infection.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 3,
+          "question_text": "What tends to make your blurred vision worse?",
+          "question_category": "aggravating",
+          "answer": "Reading",
+          "answered_at": "2025-08-16T13:31:46.932Z",
+          "original_question_data": {
+            "category": "aggravating",
+            "options": [
+              "Bright lights",
+              "Reading",
+              "Fatigue",
+              "I'm not sure"
+            ],
+            "question": "What tends to make your blurred vision worse?",
+            "relevance": "Identifying factors that worsen blurred vision can help in diagnosing underlying causes.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 4,
+          "question_text": "When do you notice your vision becoming blurry?",
+          "question_category": "onset",
+          "answer": "At night",
+          "answered_at": "2025-08-16T13:31:48.274Z",
+          "original_question_data": {
+            "category": "onset",
+            "options": [
+              "In the morning",
+              "At night",
+              "All the time",
+              "I'm not sure"
+            ],
+            "question": "When do you notice your vision becoming blurry?",
+            "relevance": "The timing of blurred vision can provide clues to its cause, such as fluctuating blood sugar levels.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 5,
+          "question_text": "How high does your fever usually get?",
+          "question_category": "severity",
+          "answer": "101-102 \u00b0F",
+          "answered_at": "2025-08-16T13:31:49.712Z",
+          "original_question_data": {
+            "category": "severity",
+            "options": [
+              "99-100 \u00b0F",
+              "101-102 \u00b0F",
+              "103 \u00b0F or higher",
+              "I'm not sure"
+            ],
+            "question": "How high does your fever usually get?",
+            "relevance": "Knowing the severity of a fever is crucial for assessing the risk of infection or other serious conditions.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 6,
+          "question_text": "What do you do that helps reduce your fever?",
+          "question_category": "relieving",
+          "answer": "Medication",
+          "answered_at": "2025-08-16T13:31:50.980Z",
+          "original_question_data": {
+            "category": "relieving",
+            "options": [
+              "Rest",
+              "Medication",
+              "Cool compresses",
+              "I'm not sure"
+            ],
+            "question": "What do you do that helps reduce your fever?",
+            "relevance": "Understanding what relieves a fever can guide treatment options and management strategies.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 7,
+          "question_text": "Have you been feeling more thirsty than usual?",
+          "question_category": "characteristics",
+          "answer": "Yes, very thirsty",
+          "answered_at": "2025-08-16T13:31:52.463Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, very thirsty",
+              "A little more than usual",
+              "No change",
+              "I'm not sure"
+            ],
+            "question": "Have you been feeling more thirsty than usual?",
+            "relevance": "Excessive thirst combined with frequent urination could indicate high blood sugar levels.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 8,
+          "question_text": "How often do you experience blurred vision?",
+          "question_category": "frequency",
+          "answer": "Several times a day",
+          "answered_at": "2025-08-16T13:31:55.162Z",
+          "original_question_data": {
+            "category": "frequency",
+            "options": [
+              "Constantly",
+              "Several times a day",
+              "Occasionally",
+              "I'm not sure"
+            ],
+            "question": "How often do you experience blurred vision?",
+            "relevance": "Frequency helps in identifying if blurred vision is a persistent issue or related to specific triggers.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 9,
+          "question_text": "What usually makes your fatigue feel a bit better?",
+          "question_category": "relieving",
+          "answer": "Sleeping",
+          "answered_at": "2025-08-16T13:31:58.904Z",
+          "original_question_data": {
+            "category": "relieving",
+            "options": [
+              "Sleeping",
+              "Drinking fluids",
+              "Taking breaks",
+              "I'm not sure"
+            ],
+            "question": "What usually makes your fatigue feel a bit better?",
+            "relevance": "Identifying relieving factors for fatigue can aid in managing symptoms and improving quality of life.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 10,
+          "question_text": "What activities seem to make your fatigue worse?",
+          "question_category": "aggravating",
+          "answer": "Physical exertion",
+          "answered_at": "2025-08-16T13:32:13.276Z",
+          "original_question_data": {
+            "category": "aggravating",
+            "options": [
+              "Physical exertion",
+              "Mental tasks",
+              "Stress",
+              "I'm not sure"
+            ],
+            "question": "What activities seem to make your fatigue worse?",
+            "relevance": "Knowing what aggravates fatigue can help in planning daily activities and avoiding exacerbation.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 11,
+          "question_text": "What symptoms do you experience when your fever is high?",
+          "question_category": "characteristics",
+          "answer": "Chills",
+          "answered_at": "2025-08-16T13:32:15.877Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Chills",
+              "Sweating",
+              "Feeling hot",
+              "I'm not sure"
+            ],
+            "question": "What symptoms do you experience when your fever is high?",
+            "relevance": "Characterizing symptoms associated with fever can help in diagnosing the underlying cause.",
+            "type": "multiple_choice"
+          }
+        }
+      ]
+    },
+    "files_uploaded": {},
+    "timestamp": "2025-08-16T19:02:39.401211",
+    "data_source": "ai_analysis",
+    "step_completed": true
+  },
+  "step_completion_status": {
+    "step1": {
+      "completed": true,
+      "timestamp": "2025-08-16T18:50:13.956885",
+      "form_fields_count": 1,
+      "ai_fields_count": 0,
+      "files_count": 0
+    },
+    "step2": {
+      "completed": true,
+      "timestamp": "2025-08-16T18:50:47.599955",
+      "form_fields_count": 23,
+      "ai_fields_count": 1,
+      "files_count": 1
+    },
+    "step3": {
+      "completed": true,
+      "timestamp": "2025-08-16T18:51:00.980807",
+      "form_fields_count": 13,
+      "ai_fields_count": 0,
+      "files_count": 0
+    },
+    "step4": {
+      "completed": true,
+      "timestamp": "2025-08-16T18:52:04.580765",
+      "form_fields_count": 0,
+      "ai_fields_count": 2,
+      "files_count": 0
+    },
+    "step5": {
+      "completed": true,
+      "timestamp": "2025-08-16T19:00:54.054796",
+      "form_fields_count": 1,
+      "ai_fields_count": 3,
+      "files_count": 0
+    },
+    "step6": {
+      "completed": true,
+      "timestamp": "2025-08-16T19:02:39.401211",
+      "form_fields_count": 3,
+      "ai_fields_count": 9,
+      "files_count": 0
+    }
+  },
+  "step_completed": 6
+}
